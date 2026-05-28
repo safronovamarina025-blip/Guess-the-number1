@@ -1,3 +1,4 @@
+
 # Версия с ограничением на 10 попыток
 import random
 
@@ -22,3 +23,4 @@ for attempt in range(1, max_attempts + 1):
 
 if guess != secret:
     print(f"Попытки кончились. Было загадано число {secret}.")
+#A
